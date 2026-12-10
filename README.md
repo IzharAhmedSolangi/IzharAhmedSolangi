@@ -1,5 +1,21 @@
 # 💫 About Me:
-👋 Hi, I’m @IzharAhmedSolangi<br>👀 I’m interested in developing dynamic website<br>🌱 I’m currently working as a backend developer <br>💞️ I’m looking to collaborate on java , JavaScript<br>📫 How to reach me : solangi.66.izhar@gmail.com
+Hi, I'm **@IzharAhmedSolangi** 👋
+
+💻 I'm a **Senior Python Backend Developer** passionate about building scalable, efficient, and reliable backend systems.
+
+🚀 Experienced in **Python, Django, Django REST Framework, FastAPI, and RESTful APIs**.
+
+🤖 Exploring **Generative AI, LLMs, AI Agents, and OpenAI integrations**.
+
+☁️ Working with **AWS, Docker, Linux, PostgreSQL, Redis, and CI/CD**.
+
+🌱 Currently expanding my knowledge of **Java, JavaScript, and modern software architecture**.
+
+🤝 Open to collaborating on exciting **Backend, AI/ML, and Full-Stack projects**.
+
+📫 Reach me at: **solangiizhar66@gmail.com**
+
+⚡ Always learning, building, and solving real-world problems!
 
 
 # 💻 Tech Stack:
